@@ -19,6 +19,10 @@ on:
 
 jobs:
   build:
+      defaults:
+      run:
+        working-directory: "goodday safe home"
+
     runs-on: windows-latest
 
     # 👇 תוסיף את 3 השורות האלה בדיוק כאן:
