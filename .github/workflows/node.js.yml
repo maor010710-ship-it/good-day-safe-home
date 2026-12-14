@@ -11,6 +11,28 @@ on:
 
 jobs:
   build:
+name: Node.js CI
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    # 👇 תוסיף את 3 השורות האלה בדיוק כאן:
+    defaults:
+      run:
+        working-directory: ./goodday safe home
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm install
 
     runs-on: ubuntu-latest
 
